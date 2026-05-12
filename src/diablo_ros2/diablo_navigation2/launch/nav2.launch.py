@@ -28,6 +28,8 @@ def generate_launch_description():
             use_map,
             '.yaml']
     )
+
+    # 参数文件夹
     param_dir = LaunchConfiguration(
         'params_file',
         default = [nav2_dir,'/params','/diablo_nav2.yaml']
